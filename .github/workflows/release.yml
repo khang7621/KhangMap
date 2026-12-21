@@ -1,0 +1,35 @@
+name: Publish Khang Map
+on:
+  push:
+    branches: [main]
+    paths: [release.json, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: khangmap-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check file and publish signed APK
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version release.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          digest=$(jq -er .sha256 release.json)
+          [[ "$digest" =~ ^[0-9a-f]{64}$ ]]
+          printf '%s  KhangMap.apk\n' "$digest" | sha256sum -c -
+          file="KhangMap-$version.apk"
+          cp KhangMap.apk "$file"
+          jq -er .notes release.json > notes.txt
+          gh release create "v$version" "$file" --target "$GITHUB_SHA" --title "Khang Map $version" --notes-file notes.txt --latest
