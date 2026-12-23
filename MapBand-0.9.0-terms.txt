@@ -1,0 +1,11 @@
+Map Band • Điều khoản sử dụng và quyền riêng tư
+
+Dùng để tham khảo. Kiểm tra tuyến trước khi khởi hành và tuân thủ biển báo. Tuyến xe hai bánh của Google đang thử nghiệm và có thể thiếu đường phù hợp. Dừng xe an toàn trước khi thao tác. Không dùng cho tình huống khẩn cấp.
+
+Tuyến miễn phí dùng Valhalla (điểm đi, điểm đến), OpenFreeMap và OpenMapTiles (khu vực xem bản đồ). Dữ liệu © OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Ô đường phố được lưu tạm trong bộ nhớ đệm riêng. Tìm địa chỉ gửi từ khóa tới Photon. Link ghim Google có thể được mở để lấy điểm đến.
+
+Khi chọn Google, thiết bị gửi điểm đi, điểm đến, loại xe, vị trí và đoạn tuyến cần hiển thị đến Google. Ảnh và chỉ dẫn được chuyển sang vòng đã ghép đôi. Khóa API do bạn cung cấp, lưu mã hóa trên điện thoại. Bạn có thể xóa khóa trong Nguồn dẫn đường. Bạn chịu trách nhiệm về chi phí trong dự án Google Cloud. Bộ đếm trên máy không thay thế giới hạn của Google.
+
+Khi dùng Google Maps, bạn đồng ý tuân thủ điều khoản của Google, bao gồm điều khoản bổ sung cho Google Maps và Google Earth. Xem https://policies.google.com/terms và https://maps.google.com/help/terms_maps/ cùng chính sách quyền riêng tư https://policies.google.com/privacy.
+
+Chế độ thông báo chỉ xử lý chỉ dẫn từ Google Maps trong phiên bật. GPS chạy khi đang dẫn đường. Bấm Dừng để kết thúc. Nhật ký tùy chọn lưu trên máy. Xóa dữ liệu ứng dụng sẽ xóa cấu hình và khóa. Báo lỗi tại https://github.com/khang7621/KhangMap/issues. Không gửi khóa API hay ZIP ghép nối.
